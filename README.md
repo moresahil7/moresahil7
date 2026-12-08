@@ -1,32 +1,65 @@
-<h1> Hii, I am Sahil </h1>
+# Hey, I'm Sahil More 👋
 
+### Software Engineer @ PlexTrac (Brinqa)
 
+Previously @ Meesho and Uptycs.
 
-- ✨ Visit my portfolio <a href="https://moresahil7.vercel.app/">here</a>.
-- 🔭 I’m currently working on "**MERN Stack PROJECT**"
-- 🗼 I'm currently learning  "**Backend Development**"
-- 🌱 Exploring Data Structures and Algorithms.
-- 👯 I’m looking to collaborate on **Open source projects**
+I'm a Software Engineer passionate about building scalable web applications, developer tools, and intuitive user experiences.
 
-<h3 align="left">Feel free to reach me out on:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/moresahil7/" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="https://www.linkedin.com/in/moresahil7/" height="30" width="40" /></a> <a href="https://www.instagram.com/moresahil7" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="https://www.instagram.com/moresahil7" height="30" width="40" /></a>
+I enjoy exploring system architecture, frontend infrastructure, performance optimization, and modern web technologies. I also love experimenting with new ideas and building things that solve real-world problems.
 
-</p>
+### 💼 Experience
 
-<h3 align="left">Languages and Tools:</h3>
+- **Software Engineer — PlexTrac (Brinqa)**  
+  Building next-generation security and exposure management platforms, scalable frontend experiences, and design systems.
 
-  
-  <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a><a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-     <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-     <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> </a>   
-  <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  
+- **Software Development Engineer I — Meesho**  
+  Worked on the Transact team, contributing to checkout experiences, payment integrations, and performance optimizations.
 
-  
- 
+- **Uptycs**  
+  Started my professional journey here, working on software engineering projects and growing my development skills.
 
- 
+### 🚀 What I'm Interested In
 
+- Building scalable frontend architectures.
+- Full-stack application development.
+- Developer tools and design systems.
+- Web performance and optimization.
+- AI-powered applications, agents, and RAG systems.
+- Open-source contributions.
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+JavaScript · TypeScript · HTML · CSS · Go · Rust · Java
+
+**Frontend**
+
+React.js · Redux · Tailwind CSS · shadcn/ui · Radix UI · Vite
+
+**Backend & Infrastructure**
+
+Node.js · Express.js · REST APIs · Redis · Docker
+
+**Tools & Technologies**
+
+Git · GitHub · Webpack · Jest · Figma · Prometheus · Grafana
+
+### 🌱 Currently Exploring
+
+- Backend engineering and system design.
+- Rust and native application development.
+- AI agents, RAG, and LLM-powered applications.
+- Advanced data structures and algorithms.
+
+### 📫 Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/moresahil7/)
+- 📸 [Instagram](https://www.instagram.com/moresahil7/)
+
+---
+
+⭐ Feel free to explore my repositories, connect, or collaborate on interesting projects!
+
+*Always curious. Always building.*
